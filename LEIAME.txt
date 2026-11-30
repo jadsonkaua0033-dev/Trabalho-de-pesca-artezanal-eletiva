@@ -1,0 +1,5 @@
+As fotos dos peixes carregam automaticamente da Wikipédia / Wikimedia Commons quando o site é aberto (precisa de internet).
+
+Se quiser usar fotos suas ou trocar alguma, salve aqui em .jpg com estes nomes (elas têm prioridade):
+pescada-amarela.jpg  dourada.jpg  filhote.jpg  mapara.jpg  tambaqui.jpg  camarao-da-amazonia.jpg
+Nesse caso, cite o autor da foto nos créditos.
